@@ -1,20 +1,9 @@
 # FeaturesFake Login detection
 
-- Predict IP reputation (malicious / normal).
-
-- Uses a pre-trained XGBoost model (xgb_ip_reputation_model.pkl).
-
-- Input features include network traffic metadata (spkts, dpkts, proto, service, etc.).
-
-- Returns classification and probability score.
-
-- Swagger UI available for interactive testing (/docs).
-
-
 ## Installation
 1. Clone the repository
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/FAITE-TECH/fake_login_detection.git
 cd fake-login-detection
 ```
 
