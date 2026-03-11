@@ -1,4 +1,4 @@
-# FeaturesFake Login detection
+# Fake Login detection
 
 ## Installation
 1. Clone the repository
